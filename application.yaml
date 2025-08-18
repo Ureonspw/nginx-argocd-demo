@@ -6,7 +6,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: 'https://github.com/<ton-user-github>/my-argocd-test.git'
+    repoURL: 'https://github.com/Ureonspw/nginx-argocd-demo.git'
     targetRevision: HEAD
     path: app
   destination:
